@@ -4,7 +4,7 @@
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/vikrant-project/info.git
+git clone https://github.com/dreamagent-xyz/info.git
 cd info
 ```
 
@@ -186,4 +186,4 @@ info/
 
 For issues or questions, check the application logs or database entries.
 
-**Repository**: https://github.com/vikrant-project/info (Private)
+**Repository**: https://github.com/dreamagent-xyz/info (Private)

@@ -18,7 +18,7 @@
 [![License: Elite](https://img.shields.io/badge/License-Elite-cyan.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109.0-green.svg)](https://fastapi.tiangolo.com/)
-[![Security: Elite](https://img.shields.io/badge/Security-Elite%20Grade-red.svg)](https://github.com/vikrant-project/info)
+[![Security: Elite](https://img.shields.io/badge/Security-Elite%20Grade-red.svg)](https://github.com/dreamagent-xyz/info)
 
 </div>
 
@@ -285,7 +285,7 @@ CREATE TABLE security_audits (
 
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/SecureStack.git
+git clone https://github.com/dreamagent-xyz/SecureStack.git
 cd SecureStack
 
 # Install dependencies
@@ -536,7 +536,7 @@ We welcome contributions! Here's how:
 
 ```bash
 # Clone your fork
-git clone https://github.com/vikrant-project/SecureStack.git
+git clone https://github.com/dreamagent-xyz/SecureStack.git
 
 # Create virtual environment
 python3 -m venv venv
@@ -571,8 +571,8 @@ Built with:
 
 ## 📞 Support & Contact
 
-- 🐛 **Report Issues**: [GitHub Issues](https://github.com/vikrant-project/SecureStack/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/vikrant-project/SecureStack/discussions)
+- 🐛 **Report Issues**: [GitHub Issues](https://github.com/dreamagent-xyz/SecureStack/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/dreamagent-xyz/SecureStack/discussions)
 - 🐦 **Telegram**: @soulcracks_owner
 
 ---
